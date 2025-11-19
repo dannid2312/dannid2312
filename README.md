@@ -23,6 +23,3 @@ I enjoy turning data into insights, building models, and understanding how algor
 **Email:** dannidwicahyo@gmail.com  
 **LinkedIn:** (add later)  
 **Portfolio Website:** coming soon  
-
----
-⭐ *Always learning — always building.*  
