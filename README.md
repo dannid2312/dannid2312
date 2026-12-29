@@ -1,8 +1,8 @@
 # Danni Dwicahyo
 
-**Data scientist in fraud, risk and public integrity.** I spent more than eight years analysing financial and procurement
-data at Indonesia's Corruption Eradication Commission (KPK). I'm now completing a Master of Data Science at The University of
-Queensland.
+**Data scientist in fraud, risk and public integrity.** I have more than eight years' experience analysing financial
+and procurement data at Indonesia's Corruption Eradication Commission (KPK). I'm on study leave, completing a Master of Data
+Science at The University of Queensland.
 
 **[Portfolio website](https://dannid2312.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/dannidwicahyo)**
 
