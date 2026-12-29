@@ -1,25 +1,24 @@
-# Hi, I'm Danni 👋  
-**Master of Data Science | Data Scientist (Entry Level) | Machine Learning | Analytics**
+# Hi, I'm Danni 👋
 
-I'm currently studying the **Master of Data Science** at The University of Queensland (UQ).  
-I specialise in **Python, Machine Learning, Data Analysis, Linear Algebra, and Responsible AI Governance**.  
-I enjoy turning data into insights, building models, and understanding how algorithms influence real-world decisions.
+I'm studying a **Master of Data Science at The University of Queensland (UQ)**. I build machine learning models and turn
+them into tools people can use, and I'm interested in how algorithms shape real-world decisions, especially in the public
+sector.
 
-### 🔧 Skills & Tools  
-- **Languages:** Python, SQL  
-- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, TensorFlow/Keras  
-- **Concepts:** Machine Learning, Supervised/Unsupervised Learning, Linear Algebra, Optimization, PCA  
-- **Tools:** Jupyter Notebook, Git, GitHub, VS Code  
-- **Special Interest:** Algorithmic governance, AI ethics, public-sector AI systems
+### Projects
 
-### 📚 Featured Projects  
-- 🧠 *ML Project:* Predictive modelling with Scikit-learn  
-- 📊 *Data Analysis:* Exploratory Data Analysis on large datasets  
-- 🔍 *Clustering:* Customer segmentation with k-means  
-- 🎯 *Optimization:* Gradient descent visualizer (linear algebra focus)  
-- ⚖️ *AI Governance:* Explaining algorithmic governance with real-world case data
+| Project | What it does | Built with |
+|---|---|---|
+| [Student dropout prediction](https://github.com/dannid2312/glowing-rotary-phone) | Web app that flags students at risk of dropping out, with 89% accuracy on held-out students. The same repo has an employee attrition analysis. | scikit-learn, Streamlit, Tableau |
+| [E-commerce sales dashboard](https://github.com/dannid2312/vigilant-robot) | Interactive dashboard of top product categories, review scores and best customers (RFM analysis) | pandas, Matplotlib, Streamlit |
+| [Machine learning reports](https://github.com/dannid2312/fantastic-octo-computing-machine) | Two write-ups: predicting used car prices, and recommending movies | scikit-learn, embedding models |
 
-### 📫 Connect  
-**Email:** dannidwicahyo@gmail.com  
-**LinkedIn:** (add later)  
-**Portfolio Website:** coming soon  
+### Skills
+
+- **Languages:** Python, SQL
+- **Data and machine learning:** pandas, NumPy, scikit-learn, TensorFlow/Keras, Matplotlib, Seaborn
+- **Tools:** Git, Jupyter, VS Code
+- **Interests:** Responsible AI, algorithmic governance
+
+### Contact
+
+dannidwicahyo@gmail.com
