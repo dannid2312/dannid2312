@@ -22,7 +22,7 @@ Built with Python, pandas and Streamlit.
 |---|---|---|
 | [Student dropout prediction](https://github.com/dannid2312/glowing-rotary-phone) | Web app that flags students at risk of dropping out, with 89% accuracy on held-out students. The same repo has an employee attrition analysis. | scikit-learn, Streamlit, Tableau |
 | [E-commerce sales dashboard](https://github.com/dannid2312/vigilant-robot) | Interactive dashboard of top product categories, review scores and best customers (RFM analysis) | pandas, Matplotlib, Streamlit |
-| [Baby food journal](https://github.com/dannid2312/journayline) | Private web app for parents of a baby starting solids: logs meals and reactions, and shows whether a food has been given before | JavaScript, SQL, Cloudflare Workers |
+| [First Bites](https://github.com/dannid2312/first-bites) | Private food journal for parents of a baby starting solids: logs meals and reactions, and shows whether a food has been given before | JavaScript, SQL, Cloudflare Workers |
 | [Machine learning reports](https://github.com/dannid2312/fantastic-octo-computing-machine) | Two write-ups in Indonesian: predicting used car prices, and recommending movies | scikit-learn, embedding models |
 
 ### Skills
