@@ -1,6 +1,6 @@
 # Danni Dwicahyo
 
-**Investigator · Investor · Trader · Engineer · Coder · Father**
+**Analyst · Engineer · Coder · Father**
 
 I use data to find fraud and protect public money. I have more than eight years' experience analysing financial
 and procurement data at Indonesia's Corruption Eradication Commission (KPK). I'm on study leave, completing a Master of Data
